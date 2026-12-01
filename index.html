@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmet Kerem Kerimoğlu — Portfolyo</title>
+  <meta name="description" content="Ahmet Kerem Kerimoğlu: Bilgisayar Mühendisliği öğrencisi, eski Microsoft stajyeri ve TechVizit kurucu ortağı. Yapay zekâ, backend ve OOP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Açılış -->
+  <div id="boot" aria-hidden="true">
+    <pre id="boot-log"></pre>
+    <div class="boot-bar"><span></span></div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo" data-magnetic>AK<span>.</span></a>
+    <nav>
+      <a href="#deneyim">Deneyim</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#yolculuk">Yolculuk</a>
+      <a href="#yetenekler">Yetenekler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <button class="kbd-hint" id="open-palette" aria-label="Komut paletini aç"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="eyebrow mono"><span class="pulse"></span> bilgisayar mühendisliği öğrencisi · tekirdağ, türkiye</p>
+        <h1>
+          <span class="line"><span class="scramble" data-text="Ahmet Kerem">Ahmet Kerem</span></span>
+          <span class="line serif"><span class="scramble" data-text="Kerimoğlu">Kerimoğlu</span></span>
+        </h1>
+        <p class="lede">
+          Görüntüden <em>anlam</em>, metinden <em>bağlam</em>, fikirden <em>ürün</em> çıkaran
+          bir Bilgisayar Mühendisliği öğrencisiyim. Microsoft'ta stajyer mühendis olarak yerel bir RAG asistanı geliştirdim; TechVizit'te kurucu ortak ve yazılım ekip lideri olarak bir dijital kartvizit platformunun teknik altyapısını ve operasyonlarını yönettim. Hedefim: yapay zekâda uzmanlaşmak.
+        </p>
+        <p class="rotator mono">&gt; şu an: <span id="rotate"></span><span class="caret">_</span></p>
+        <div class="cta">
+          <a class="btn primary" href="#projeler" data-magnetic>Projeleri gör</a>
+          <a class="btn" href="https://github.com/keremkerimoglu" target="_blank" rel="noopener" data-magnetic>GitHub ↗</a>
+        </div>
+      </div>
+      <p class="hint mono" aria-hidden="true">ipucu: arka plandaki bir düğüme tıkla → BFS</p>
+      <div class="scroll-cue mono" aria-hidden="true">kaydır<span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Python</span><i>✦</i><span>OOP</span><i>✦</i><span>OpenCV</span><i>✦</i><span>RAG</span><i>✦</i><span>Flask</span><i>✦</i><span>MySQL</span><i>✦</i><span>Spring Boot</span><i>✦</i><span>React</span><i>✦</i><span>WebXR</span><i>✦</i><span>NumPy</span><i>✦</i><span>SQLite</span><i>✦</i><span>JWT</span><i>✦</i><span>Streamlit</span><i>✦</i>
+        <span>Python</span><i>✦</i><span>OOP</span><i>✦</i><span>OpenCV</span><i>✦</i><span>RAG</span><i>✦</i><span>Flask</span><i>✦</i><span>MySQL</span><i>✦</i><span>Spring Boot</span><i>✦</i><span>React</span><i>✦</i><span>WebXR</span><i>✦</i><span>NumPy</span><i>✦</i><span>SQLite</span><i>✦</i><span>JWT</span><i>✦</i><span>Streamlit</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div><b data-count="5">0</b><span>açık kaynak proje</span></div>
+      <div><b data-count="4">0</b><span>farklı alan: AI · CV · Web · XR</span></div>
+      <div><b data-count="7">0</b><span>milyar parametre, tamamen yerelde</span></div>
+      <div><b data-count="2">0</b><span>sertifika · 1 kurulan girişim</span></div>
+    </section>
+
+    <!-- DENEYİM -->
+    <section id="deneyim" class="section">
+      <div class="section-head reveal">
+        <span class="num mono">01</span>
+        <h2>Kariyer <span class="serif">günlüğü</span></h2>
+        <p class="mono">$ git log --graph kariyer</p>
+      </div>
+      <div class="exp">
+        <article class="exp-row reveal" data-tilt>
+          <div class="exp-meta mono"><span class="hash">a3f9c21</span><span class="branch">HEAD → staj</span><time>2026</time></div>
+          <div class="exp-main">
+            <h3>Microsoft <span class="serif">· Stajyer Mühendis</span></h3>
+            <p>Python ve Microsoft Foundry Local SDK ile tamamen yerelde çalışan, çevrimdışı öncelikli ve gizlilik odaklı bir RAG asistanı geliştirdim.</p>
+            <ul class="exp-list">
+              <li>Anlamsal arama ve metin üretimi için Qwen3-Embedding-0.6B ve Qwen2.5-7B-Instruct modellerini entegre ettim.</li>
+              <li>SQLite ve NumPy ile kosinüs benzerliğine dayalı bir anlamsal arama hattı kurdum.</li>
+              <li>Bağlam tabanlı prompt mühendisliğiyle halüsinasyonları azalttım ve kaynak izlenebilirliğini iyileştirdim.</li>
+            </ul>
+            <a class="card-link" href="https://github.com/keremkerimoglu/Microsof_RAG_Project" target="_blank" rel="noopener">Staj projesini incele ↗</a>
+          </div>
+          <div class="exp-logo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="exp-row reveal" data-tilt>
+          <div class="exp-meta mono"><span class="hash">7be04d9</span><span class="branch">girişim</span><time>2025 – 2026</time></div>
+          <div class="exp-main">
+            <h3>TechVizit <span class="serif">· Kurucu Ortak & Yazılım Ekip Lideri</span></h3>
+            <p>Dijital kartvizit platformumuzun hem teknik altyapısını hem de operasyonel süreçlerini yönettim.</p>
+            <ul class="exp-list">
+              <li>OOP prensiplerine dayalı, ölçeklenebilir bir sistem mimarisinin geliştirilmesinde yazılım ekibine liderlik ettim.</li>
+              <li>HTML5, PHP ve MySQL ile uçtan uca çözümler geliştirdim; VPS altyapısını ve sunucu operasyonlarını yönettim.</li>
+              <li>Ürün tasarımı, satış operasyonları ve büyüme stratejisini planladım.</li>
+            </ul>
+          </div>
+          <div class="exp-badge mono" aria-hidden="true">co<br />founder</div>
+        </article>
+        <article class="exp-row reveal" data-tilt>
+          <div class="exp-meta mono"><span class="hash">e2d41b7</span><span class="branch">eğitim</span><time>2023 – devam</time></div>
+          <div class="exp-main">
+            <h3>Tekirdağ Namık Kemal Üniversitesi <span class="serif">· Bilgisayar Mühendisliği</span></h3>
+            <p>Yapay zekâ ve makine öğrenmesi alanlarında kendimi geliştiriyorum. Hedefim bu alanda uzmanlaşmak ve yapay zekâ üzerine yüksek lisans yapmak.</p>
+          </div>
+          <div class="exp-badge mono" aria-hidden="true">B.Sc.<br />CENG</div>
+        </article>
+        <div class="certs">
+          <article class="cert reveal" data-tilt>
+            <span class="branch mono">sertifika</span>
+            <h4>Uygulamalarla Object-Oriented Programming</h4>
+            <p class="mono">BTK Akademi</p>
+          </article>
+          <article class="cert reveal" data-tilt>
+            <span class="branch mono">sertifika</span>
+            <h4>AI Innovators Internship Program</h4>
+            <p class="mono">yapay zekâ · staj programı</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJELER -->
+    <section id="projeler" class="section">
+      <div class="section-head reveal">
+        <span class="num mono">02</span>
+        <h2>Seçili <span class="serif">projeler</span></h2>
+        <p>Her biri farklı bir problemi çözmek için yazıldı. Kartların üzerinde gezin.</p>
+      </div>
+
+      <div class="projects">
+        <article class="card big reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top mono"><span>Python · OpenCV</span><span>2026 · 11</span></div>
+          <h3>Tabldot İsraf Analizi</h3>
+          <p>Tabldot fotoğrafından yemek israfı analizi: tepsi tespiti, bölme segmentasyonu ve günlük menüye göre yemek tanıma. Menü web'den çekilip bulanık eşleştirme ile tabaklarla eşleniyor.</p>
+          <figure class="shot">
+            <img loading="lazy" src="https://raw.githubusercontent.com/keremkerimoglu/goruntu_isleme_proje/HEAD/ciktilar/artik_001_bolmeler.jpg" alt="Tepsi bölmelerinin segmentasyon çıktısı" onerror="this.closest('figure').remove()" />
+          </figure>
+          <ul class="tags mono"><li>opencv</li><li>numpy</li><li>scikit-learn</li><li>rapidfuzz</li><li>streamlit</li></ul>
+          <a class="card-link" href="https://github.com/keremkerimoglu/goruntu_isleme_proje" target="_blank" rel="noopener">Kodu incele ↗</a>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top mono"><span>Python · LLM</span><span class="ms-tag">Microsoft stajı</span></div>
+          <h3>Yerel RAG Asistanı</h3>
+          <p>Dış API'ye bağımlı olmayan, gizlilik odaklı RAG sistemi. Vektörler SQLite'ta, arama NumPy ile kosinüs benzerliği, cevaplar Qwen 2.5 7B ile, Microsoft Foundry Local üzerinde. KVKK uyumlu, halüsinasyona karşı katı prompt'lar.</p>
+          <div class="mini-viz" aria-hidden="true"><canvas class="rag-viz"></canvas></div>
+          <ul class="tags mono"><li>foundry local</li><li>qwen</li><li>embeddings</li><li>sqlite</li></ul>
+          <a class="card-link" href="https://github.com/keremkerimoglu/Microsof_RAG_Project" target="_blank" rel="noopener">Kodu incele ↗</a>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top mono"><span>Java · React</span><span>2026 · 05</span></div>
+          <h3>Sağlık Takip Sistemi</h3>
+          <p>Hasta, doktor ve yönetici panelleri olan full-stack hastane sistemi: randevu, reçete, ilaç, departman, geri bildirim ve raporlama. Spring Boot REST API, JWT kimlik doğrulama, React + Vite arayüz.</p>
+          <ul class="tags mono"><li>spring boot</li><li>spring security</li><li>jwt</li><li>react</li><li>vite</li></ul>
+          <a class="card-link" href="https://github.com/keremkerimoglu/healthcare-tracking-system" target="_blank" rel="noopener">Kodu incele ↗</a>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top mono"><span>HTML · WebXR</span><span>2026 · 08</span></div>
+          <h3>AR Menü Demo</h3>
+          <p>Restoran menüsündeki yemeği masanın üstünde 3D görmek için tek dosyalık AR deneyimi. Google &lt;model-viewer&gt; ile iOS Quick Look ve Android Scene Viewer desteği.</p>
+          <div class="ar-orb" aria-hidden="true"><div class="ring"></div><div class="ring r2"></div><div class="ring r3"></div></div>
+          <ul class="tags mono"><li>model-viewer</li><li>glb / usdz</li><li>ar</li></ul>
+          <a class="card-link" href="https://github.com/keremkerimoglu/ar-menu-demo" target="_blank" rel="noopener">Kodu incele ↗</a>
+        </article>
+
+        <article class="card reveal" data-tilt>
+          <div class="card-glow"></div>
+          <div class="card-top mono"><span>Python · GUI</span><span>2026 · 04</span></div>
+          <h3>QR Kod Üretici</h3>
+          <p>Canlı önizlemeli, renk seçenekli, H seviyesi hata düzeltmeli masaüstü QR üretici. PyInstaller ile Python kurulumu gerektirmeyen tek bir EXE olarak paketlendi.</p>
+          <div class="qr-anim" aria-hidden="true"></div>
+          <ul class="tags mono"><li>tkinter</li><li>qrcode</li><li>pyinstaller</li></ul>
+          <a class="card-link" href="https://github.com/keremkerimoglu/QR_Creater" target="_blank" rel="noopener">Kodu incele ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- YOLCULUK -->
+    <section id="yolculuk" class="section">
+      <div class="section-head reveal">
+        <span class="num mono">03</span>
+        <h2>Kod <span class="serif">yolculuğu</span></h2>
+        <p>Üniversiteden girişime, girişimden Microsoft'a.</p>
+      </div>
+      <ol class="timeline">
+        <li class="reveal"><time class="mono">2023</time><h4>Bilgisayar Mühendisliği</h4><p>Tekirdağ Namık Kemal Üniversitesi'nde mühendislik yolculuğu başladı.</p></li>
+        <li class="reveal"><time class="mono">2024 · 11</time><h4>GitHub'a ilk adım</h4><p>Projelerimi açık kaynak olarak paylaşmaya başladım.</p></li>
+        <li class="reveal"><time class="mono">2025</time><h4>TechVizit kuruldu</h4><p>Dijital kartvizit platformu: kurucu ortak ve yazılım ekip lideri.</p></li>
+        <li class="reveal"><time class="mono">2026 · 04</time><h4>QR Kod Üretici</h4><p>TechVizit için ilk dağıtılabilir masaüstü aracı: GUI + EXE paketleme.</p></li>
+        <li class="reveal"><time class="mono">2026 · 05</time><h4>Sağlık Takip Sistemi</h4><p>Katmanlı mimari, JWT ve rol tabanlı yetkilendirmeyle uçtan uca full-stack.</p></li>
+        <li class="reveal"><time class="mono">2026 · 08</time><h4>AR Menü</h4><p>Web'in sınırlarını zorlayan artırılmış gerçeklik denemeleri.</p></li>
+        <li class="reveal"><time class="mono">2026</time><h4>Microsoft stajı</h4><p>Stajyer mühendis olarak Foundry Local ile yerel, gizlilik odaklı RAG asistanı.</p></li>
+        <li class="reveal"><time class="mono">2026 · 11</time><h4>Tabldot İsraf Analizi</h4><p>Bilgisayarlı görü ile gerçek dünya problemi: yemek israfı.</p></li>
+        <li class="reveal next"><time class="mono">sırada →</time><h4>Yapay zekâ yüksek lisansı</h4><p>Makine öğrenmesini derinleştirip yapay zekâda uzmanlaşmak.</p></li>
+      </ol>
+    </section>
+
+    <!-- YETENEKLER -->
+    <section id="yetenekler" class="section">
+      <div class="section-head reveal">
+        <span class="num mono">04</span>
+        <h2>Araç <span class="serif">kutusu</span></h2>
+        <p>Projelerde gerçekten kullandıklarım.</p>
+      </div>
+      <div class="skills">
+        <div class="skill-group reveal"><h4 class="mono">// diller</h4><p>Python · Java · SQL · JavaScript · PHP</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// yapay zekâ</h4><p>RAG · Embeddings · Prompt Engineering · Qwen · Foundry Local · scikit-learn</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// backend & veri</h4><p>Flask · REST API · Spring Boot · JWT · MySQL · SQLite · Veritabanı tasarımı · OOP</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// görüntü işleme</h4><p>OpenCV · Segmentasyon · Şablon eşleme · NumPy</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// frontend & xr</h4><p>React · Vite · HTML5/CSS · model-viewer · WebXR</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// altyapı & araçlar</h4><p>Git & GitHub · VPS / sunucu yönetimi · Streamlit · PyInstaller · pytest</p></div>
+        <div class="skill-group reveal"><h4 class="mono">// konuşma dilleri</h4><p>Türkçe (ana dil) · İngilizce (A2)</p></div>
+      </div>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim" class="contact">
+      <p class="mono eyebrow">05 — iletişim</p>
+      <h2 class="big-cta reveal">
+        <a href="https://www.linkedin.com/in/kerem-kerimoglu-7388322a6/" target="_blank" rel="noopener" data-magnetic>
+          Birlikte bir şey<br /><span class="serif">inşa edelim</span> <span class="arrow">↗</span>
+        </a>
+      </h2>
+      <div class="socials mono">
+        <a href="https://www.linkedin.com/in/kerem-kerimoglu-7388322a6/" target="_blank" rel="noopener" data-magnetic>LinkedIn</a>
+        <a href="https://github.com/keremkerimoglu" target="_blank" rel="noopener" data-magnetic>GitHub</a>
+        <a href="mailto:keremkerimoglu.285@gmail.com" data-magnetic>E-posta</a>
+      </div>
+      <p class="mono location">📍 Tekirdağ, Türkiye</p>
+    </section>
+  </main>
+
+  <footer class="mono">
+    <span>© <span id="year"></span> Ahmet Kerem Kerimoğlu</span>
+    <span>Türkiye'den sevgiyle kodlandı</span>
+  </footer>
+
+  <!-- Komut paleti -->
+  <div id="palette" role="dialog" aria-modal="true" aria-label="Komut paleti" hidden>
+    <div class="palette-box">
+      <input id="palette-input" class="mono" placeholder="Bir yere git veya komut yaz…" autocomplete="off" />
+      <ul id="palette-list"></ul>
+      <p class="palette-foot mono">↑↓ gez · Enter seç · Esc kapat</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
